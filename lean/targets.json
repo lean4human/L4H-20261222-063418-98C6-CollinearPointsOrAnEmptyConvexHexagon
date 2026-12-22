@@ -9,5 +9,33 @@
   "harness_revision": "1380b21ebd6fb5b4bdfead5e585487f932178f23",
   "repository": "lean4human/L4H-20261222-063418-98C6-CollinearPointsOrAnEmptyConvexHexagon",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "9148ec2c976a5ea883b6102f035bd8c4383ee1943de113e30b403b10081db511",
+      "source": {
+        "revision": "421a65a066f2c914c53823e0892a4bb39ad9027d",
+        "path": "README.md",
+        "sha256": "b87ee88aee66493069cf874dc5ff08d34342e7a7de927ce5cef44a3311691eb1",
+        "authors": [
+          "David R. Wood"
+        ],
+        "locator": "Generalised Empty Hexagon Conjecture, conjecture and the first sentence of the following paragraph",
+        "prior_credit": "David R. Wood posed the general question in 2014. Gerken and Nicolás independently settled the general-position case, for which Wood also cites Valtr."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every integer $\\ell\\ge3$ there exists a threshold $N$ such that every finite set $P$ of at least $N$ points in the real plane contains either $\\ell$ collinear points or six points in convex position whose convex hull contains no further point of $P$.",
+          "title": "Wood's generalised empty hexagon conjecture",
+          "value": "This asks how much collinearity can be allowed while still forcing an empty hexagon in sufficiently large point sets."
+        },
+        "zh": {
+          "statement": "对每个整数 $\\ell\\ge3$，存在阈值 $N$，使得实平面上每个至少含 $N$ 个点的有限点集 $P$，或者有 $\\ell$ 个点共线，或者有六个点处于凸位置且其凸包不含 $P$ 中的任何其他点。",
+          "title": "广义空六边形猜想",
+          "value": "问题研究在限制共线点数时，充分大的平面点集是否必有空六边形。"
+        }
+      }
+    }
+  }
 }
