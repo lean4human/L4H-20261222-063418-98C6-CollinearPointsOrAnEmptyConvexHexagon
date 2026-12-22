@@ -1,0 +1,109 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The lower endpoint of the collinearity range is three. The threshold comparison includes equality and the convex hull includes the polygon boundary.",
+      "clause": "range",
+      "conclusion": "The finite set contains a collinear subfamily of the prescribed size or a six-element convex-independent subfamily whose hull contains no extra input point.",
+      "definitions": "A point is an element of the real coordinate plane and a finite point set is a finset, which excludes multiplicities.",
+      "dependencies": "Mathlib supplies collinearity, convex hull and finset cardinality. The target only states the conjecture and introduces no new assumptions.",
+      "hypotheses": "The domain is natural collinearity counts at least three. The input finite set must have cardinality at least the chosen threshold.",
+      "nonvacuity": "There are finite real point sets of arbitrarily large cardinality, including among sets with no three collinear points.",
+      "quantifiers": "Every natural number at least three is quantified, including three. This is equivalent to the source integer range.",
+      "scope_and_credit": "This clause belongs to Wood's conjecture or its explicit definition on OPG 59923. The known general-position case is separately accounted for.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The lower endpoint of the collinearity range is three. The threshold comparison includes equality and the convex hull includes the polygon boundary.",
+      "clause": "threshold",
+      "conclusion": "The finite set contains a collinear subfamily of the prescribed size or a six-element convex-independent subfamily whose hull contains no extra input point.",
+      "definitions": "A point is an element of the real coordinate plane and a finite point set is a finset, which excludes multiplicities.",
+      "dependencies": "Mathlib supplies collinearity, convex hull and finset cardinality. The target only states the conjecture and introduces no new assumptions.",
+      "hypotheses": "The domain is natural collinearity counts at least three. The input finite set must have cardinality at least the chosen threshold.",
+      "nonvacuity": "There are finite real point sets of arbitrarily large cardinality, including among sets with no three collinear points.",
+      "quantifiers": "The natural threshold may depend on the collinearity parameter alone. Any negative integer threshold in the source could be raised to zero.",
+      "scope_and_credit": "This clause belongs to Wood's conjecture or its explicit definition on OPG 59923. The known general-position case is separately accounted for.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The lower endpoint of the collinearity range is three. The threshold comparison includes equality and the convex hull includes the polygon boundary.",
+      "clause": "size",
+      "conclusion": "The finite set contains a collinear subfamily of the prescribed size or a six-element convex-independent subfamily whose hull contains no extra input point.",
+      "definitions": "The finset is over a two-dimensional real coordinate space and its cardinality agrees with the number of distinct input points.",
+      "dependencies": "Mathlib supplies collinearity, convex hull and finset cardinality. The target only states the conjecture and introduces no new assumptions.",
+      "hypotheses": "The domain is natural collinearity counts at least three. The input finite set must have cardinality at least the chosen threshold.",
+      "nonvacuity": "There are finite real point sets of arbitrarily large cardinality, including among sets with no three collinear points.",
+      "quantifiers": "The natural collinearity parameter is chosen first, followed by a threshold chosen before the universally quantified finite point set.",
+      "scope_and_credit": "This clause belongs to Wood's conjecture or its explicit definition on OPG 59923. The known general-position case is separately accounted for.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The lower endpoint of the collinearity range is three. The threshold comparison includes equality and the convex hull includes the polygon boundary.",
+      "clause": "line",
+      "conclusion": "The first alternative chooses a subset of exactly the prescribed size and requires affine collinearity of all those points.",
+      "definitions": "A point is an element of the real coordinate plane and a finite point set is a finset, which excludes multiplicities.",
+      "dependencies": "Mathlib supplies collinearity, convex hull and finset cardinality. The target only states the conjecture and introduces no new assumptions.",
+      "hypotheses": "The domain is natural collinearity counts at least three. The input finite set must have cardinality at least the chosen threshold.",
+      "nonvacuity": "There are finite real point sets of arbitrarily large cardinality, including among sets with no three collinear points.",
+      "quantifiers": "The natural collinearity parameter is chosen first, followed by a threshold chosen before the universally quantified finite point set.",
+      "scope_and_credit": "This clause belongs to Wood's conjecture or its explicit definition on OPG 59923. The known general-position case is separately accounted for.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The lower endpoint of the collinearity range is three. The threshold comparison includes equality and the convex hull includes the polygon boundary.",
+      "clause": "subset",
+      "conclusion": "The hexagon vertices are chosen as a subset of the given input set, so all six are points of the original family.",
+      "definitions": "A point is an element of the real coordinate plane and a finite point set is a finset, which excludes multiplicities.",
+      "dependencies": "Mathlib supplies collinearity, convex hull and finset cardinality. The target only states the conjecture and introduces no new assumptions.",
+      "hypotheses": "The domain is natural collinearity counts at least three. The input finite set must have cardinality at least the chosen threshold.",
+      "nonvacuity": "There are finite real point sets of arbitrarily large cardinality, including among sets with no three collinear points.",
+      "quantifiers": "The natural collinearity parameter is chosen first, followed by a threshold chosen before the universally quantified finite point set.",
+      "scope_and_credit": "This clause belongs to Wood's conjecture or its explicit definition on OPG 59923. The known general-position case is separately accounted for.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The lower endpoint of the collinearity range is three. The threshold comparison includes equality and the convex hull includes the polygon boundary.",
+      "clause": "six",
+      "conclusion": "The finite set contains a collinear subfamily of the prescribed size or a six-element convex-independent subfamily whose hull contains no extra input point.",
+      "definitions": "Taking the cardinality of a finset equal to six ensures there are six distinct vertices throughout the convex-hull conditions.",
+      "dependencies": "Mathlib supplies collinearity, convex hull and finset cardinality. The target only states the conjecture and introduces no new assumptions.",
+      "hypotheses": "The domain is natural collinearity counts at least three. The input finite set must have cardinality at least the chosen threshold.",
+      "nonvacuity": "There are finite real point sets of arbitrarily large cardinality, including among sets with no three collinear points.",
+      "quantifiers": "The natural collinearity parameter is chosen first, followed by a threshold chosen before the universally quantified finite point set.",
+      "scope_and_credit": "This clause belongs to Wood's conjecture or its explicit definition on OPG 59923. The known general-position case is separately accounted for.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The lower endpoint of the collinearity range is three. The threshold comparison includes equality and the convex hull includes the polygon boundary.",
+      "clause": "convex",
+      "conclusion": "The finite set contains a collinear subfamily of the prescribed size or a six-element convex-independent subfamily whose hull contains no extra input point.",
+      "definitions": "For each selected point, deleting that point before forming the hull expresses that the point is an extreme vertex of the original hull.",
+      "dependencies": "Mathlib supplies collinearity, convex hull and finset cardinality. The target only states the conjecture and introduces no new assumptions.",
+      "hypotheses": "The domain is natural collinearity counts at least three. The input finite set must have cardinality at least the chosen threshold.",
+      "nonvacuity": "There are finite real point sets of arbitrarily large cardinality, including among sets with no three collinear points.",
+      "quantifiers": "The natural collinearity parameter is chosen first, followed by a threshold chosen before the universally quantified finite point set.",
+      "scope_and_credit": "This clause belongs to Wood's conjecture or its explicit definition on OPG 59923. The known general-position case is separately accounted for.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The lower endpoint of the collinearity range is three. The threshold comparison includes equality and the convex hull includes the polygon boundary.",
+      "clause": "empty",
+      "conclusion": "The hull intersection with the original input set equals the vertices. This excludes every additional point on the boundary as well as in the interior.",
+      "definitions": "A point is an element of the real coordinate plane and a finite point set is a finset, which excludes multiplicities.",
+      "dependencies": "Mathlib supplies collinearity, convex hull and finset cardinality. The target only states the conjecture and introduces no new assumptions.",
+      "hypotheses": "The domain is natural collinearity counts at least three. The input finite set must have cardinality at least the chosen threshold.",
+      "nonvacuity": "There are finite real point sets of arbitrarily large cardinality, including among sets with no three collinear points.",
+      "quantifiers": "The natural collinearity parameter is chosen first, followed by a threshold chosen before the universally quantified finite point set.",
+      "scope_and_credit": "This clause belongs to Wood's conjecture or its explicit definition on OPG 59923. The known general-position case is separately accounted for.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "99df2dc114d805c165fd98b5f8a6bf1a74fbf01e80fe99599af0a2dd31cfd7be",
+  "repository": "lean4human/L4H-20261222-063418-98C6-CollinearPointsOrAnEmptyConvexHexagon",
+  "reviewer_operation": "site-review-D5F4M-4_YEROtxDfqZgcwwyFfglL4cOcqDTUHpynk-4",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The clause checks cover the quantifier over the collinearity parameter, existence and dependence of the threshold, the universally quantified finite inputs, the collinear alternative, and each of the four parts of an empty hexagon. The English and Chinese texts retain the order of the quantifiers and the original hull condition.",
+  "source_digest": "b87ee88aee66493069cf874dc5ff08d34342e7a7de927ce5cef44a3311691eb1",
+  "target_id": "proposition"
+}
