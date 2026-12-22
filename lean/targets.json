@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "9148ec2c976a5ea883b6102f035bd8c4383ee1943de113e30b403b10081db511",
-      "source": {
-        "revision": "421a65a066f2c914c53823e0892a4bb39ad9027d",
-        "path": "README.md",
-        "sha256": "b87ee88aee66493069cf874dc5ff08d34342e7a7de927ce5cef44a3311691eb1",
-        "authors": [
-          "David R. Wood"
-        ],
-        "locator": "Generalised Empty Hexagon Conjecture, conjecture and the first sentence of the following paragraph",
-        "prior_credit": "David R. Wood posed the general question in 2014. Gerken and Nicolás independently settled the general-position case, for which Wood also cites Valtr."
-      },
       "reading": {
         "en": {
           "statement": "For every integer $\\ell\\ge3$ there exists a threshold $N$ such that every finite set $P$ of at least $N$ points in the real plane contains either $\\ell$ collinear points or six points in convex position whose convex hull contains no further point of $P$.",
@@ -35,7 +23,43 @@
           "title": "广义空六边形猜想",
           "value": "问题研究在限制共线点数时，充分大的平面点集是否必有空六边形。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "A line containing more than the requested number is allowed. A point on an edge of the hexagon counts as an additional point in its hull. The two alternatives may both occur.",
+        "correspondence": {
+          "conclusion": "Every sufficiently large set has a collinear subset of the prescribed size or six points forming an empty convex hexagon.",
+          "correspondence": "The threshold depends on the integer parameter and is chosen before the point set. Points are represented by pairs of real coordinates. An integer threshold can always be increased to a nonnegative one.",
+          "definitions": "A selected point must lie outside the hull of the other five. Intersecting the hull of all six with the original set must recover exactly the selected set.",
+          "hypotheses": "Six points are in convex position if none lies in the convex hull of the other five. Emptiness excludes additional points both inside the hexagon and on its boundary. The threshold may depend on the collinearity parameter.",
+          "reviewer": "site-review-D5F4M-4_YEROtxDfqZgcwwyFfglL4cOcqDTUHpynk-4",
+          "scope": "When the parameter is three, a point set with no qualifying line is in general position. That known case is included. No general-position assumption is imposed on the full question.",
+          "source_statement": "For every integer $\\ell\\ge3$ there exists a threshold $N$ such that every finite set $P$ of at least $N$ points in the real plane contains either $\\ell$ collinear points or six points in convex position whose convex hull contains no further point of $P$."
+        },
+        "dependencies": "Finite sets, cardinality, real affine collinearity and convex hulls.",
+        "domains": "Finite subsets of the real plane and an integer parameter at least three.",
+        "evidence": {
+          "audit_sha256": "c7242c204c0b49526e224ff0ac79ddcf79ce3b0e093d7ce178b83c30ea7719ab",
+          "owner_pull_request": 1,
+          "proposal_sha256": "99df2dc114d805c165fd98b5f8a6bf1a74fbf01e80fe99599af0a2dd31cfd7be"
+        },
+        "nonvacuity": "Arbitrarily large finite subsets of the horizontal axis meet the size condition and illustrate the collinear alternative.",
+        "preparer": "site-publication-421a65a066f2c914c53823e0892a4bb39ad9027d",
+        "reviewer": "site-review-D5F4M-4_YEROtxDfqZgcwwyFfglL4cOcqDTUHpynk-4",
+        "source_sha256": "b87ee88aee66493069cf874dc5ff08d34342e7a7de927ce5cef44a3311691eb1",
+        "target_digest": "9148ec2c976a5ea883b6102f035bd8c4383ee1943de113e30b403b10081db511"
+      },
+      "source": {
+        "authors": [
+          "David R. Wood"
+        ],
+        "locator": "Generalised Empty Hexagon Conjecture, conjecture and the first sentence of the following paragraph",
+        "path": "README.md",
+        "prior_credit": "David R. Wood posed the general question in 2014. Gerken and Nicolás independently settled the general-position case, for which Wood also cites Valtr.",
+        "revision": "421a65a066f2c914c53823e0892a4bb39ad9027d",
+        "sha256": "b87ee88aee66493069cf874dc5ff08d34342e7a7de927ce5cef44a3311691eb1"
+      },
+      "state": "ready",
+      "target_digest": "9148ec2c976a5ea883b6102f035bd8c4383ee1943de113e30b403b10081db511"
     }
   }
 }

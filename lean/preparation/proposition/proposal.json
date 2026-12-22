@@ -1,0 +1,117 @@
+{
+  "clauses": [
+    {
+      "excerpt": "\\ell\\geq3",
+      "id": "range",
+      "lean_fragment": "∀ ℓ : ℕ, 3 ≤ ℓ",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "there is an integer $ f(\\ell) $",
+      "id": "threshold",
+      "lean_fragment": "∃ N : ℕ",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "every set of at least $ f(\\ell) $ points in the plane",
+      "id": "size",
+      "lean_fragment": "∀ P : Finset (ℝ × ℝ), N ≤ P.card",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "$ \\ell $ collinear points",
+      "id": "line",
+      "lean_fragment": "L.card = ℓ ∧ Collinear ℝ (L : Set (ℝ × ℝ))",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "S\\subseteq P",
+      "id": "subset",
+      "lean_fragment": "S ⊆ P",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "six points",
+      "id": "six",
+      "lean_fragment": "S.card = 6",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "in convex position",
+      "id": "convex",
+      "lean_fragment": "∀ x ∈ S, x ∉ convexHull ℝ ((S : Set (ℝ × ℝ)) \\ {x})",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "no other point in $ P $ in the convex hull of $ S $",
+      "id": "empty",
+      "lean_fragment": "(P : Set (ℝ × ℝ)) ∩ convexHull ℝ (S : Set (ℝ × ℝ)) = (S : Set (ℝ × ℝ))",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-421a65a066f2c914c53823e0892a4bb39ad9027d",
+  "reading": {
+    "en": {
+      "contribution": "This asks how much collinearity can be allowed while still forcing an empty hexagon in sufficiently large point sets.",
+      "credit": "David R. Wood posed the general question in 2014. Gerken and Nicolás independently settled the general-position case, for which Wood also cites Valtr.",
+      "motivation": "Can many points force an empty convex hexagon even when some triples lie on lines?",
+      "statement": "For every integer $\\ell\\ge3$ there exists a threshold $N$ such that every finite set $P$ of at least $N$ points in the real plane contains either $\\ell$ collinear points or six points in convex position whose convex hull contains no further point of $P$.",
+      "title": "Wood's generalised empty hexagon conjecture"
+    },
+    "zh": {
+      "contribution": "问题研究在限制共线点数时，充分大的平面点集是否必有空六边形。",
+      "credit": "David R. Wood 于 2014 年提出这个一般问题。Gerken 和 Nicolás 分别解决了一般位置的情形，Wood 还引用了 Valtr 给出的证明。",
+      "motivation": "如果允许一些三点组共线，点数足够多时是否仍会出现空六边形，或者有指定数量的点共线？",
+      "statement": "对每个整数 $\\ell\\ge3$，存在阈值 $N$，使得实平面上每个至少含 $N$ 个点的有限点集 $P$，或者有 $\\ell$ 个点共线，或者有六个点处于凸位置且其凸包不含 $P$ 中的任何其他点。",
+      "title": "广义空六边形猜想"
+    }
+  },
+  "repository": "lean4human/L4H-20261222-063418-98C6-CollinearPointsOrAnEmptyConvexHexagon",
+  "review_scope": {
+    "boundary_cases": "A line containing more than the requested number is allowed. A point on an edge of the hexagon counts as an additional point in its hull. The two alternatives may both occur.",
+    "correspondence": {
+      "conclusion": "Every sufficiently large set has a collinear subset of the prescribed size or six points forming an empty convex hexagon.",
+      "correspondence": "The threshold depends on the integer parameter and is chosen before the point set. Points are represented by pairs of real coordinates. An integer threshold can always be increased to a nonnegative one.",
+      "definitions": "A selected point must lie outside the hull of the other five. Intersecting the hull of all six with the original set must recover exactly the selected set.",
+      "hypotheses": "Six points are in convex position if none lies in the convex hull of the other five. Emptiness excludes additional points both inside the hexagon and on its boundary. The threshold may depend on the collinearity parameter.",
+      "reviewer": "site-review-D5F4M-4_YEROtxDfqZgcwwyFfglL4cOcqDTUHpynk-4",
+      "scope": "When the parameter is three, a point set with no qualifying line is in general position. That known case is included. No general-position assumption is imposed on the full question.",
+      "source_statement": "For every integer $\\ell\\ge3$ there exists a threshold $N$ such that every finite set $P$ of at least $N$ points in the real plane contains either $\\ell$ collinear points or six points in convex position whose convex hull contains no further point of $P$."
+    },
+    "dependencies": "Finite sets, cardinality, real affine collinearity and convex hulls.",
+    "domains": "Finite subsets of the real plane and an integer parameter at least three.",
+    "nonvacuity": "Arbitrarily large finite subsets of the horizontal axis meet the size condition and illustrate the collinear alternative.",
+    "preparer": "site-publication-421a65a066f2c914c53823e0892a4bb39ad9027d",
+    "reviewer": "site-review-D5F4M-4_YEROtxDfqZgcwwyFfglL4cOcqDTUHpynk-4",
+    "source_sha256": "b87ee88aee66493069cf874dc5ff08d34342e7a7de927ce5cef44a3311691eb1",
+    "target_digest": "9148ec2c976a5ea883b6102f035bd8c4383ee1943de113e30b403b10081db511"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "David R. Wood"
+    ],
+    "locator": "Generalised Empty Hexagon Conjecture, conjecture and the first sentence of the following paragraph",
+    "path": "README.md",
+    "prior_credit": "David R. Wood posed the general question in 2014. Gerken and Nicolás independently settled the general-position case, for which Wood also cites Valtr.",
+    "revision": "421a65a066f2c914c53823e0892a4bb39ad9027d",
+    "sha256": "b87ee88aee66493069cf874dc5ff08d34342e7a7de927ce5cef44a3311691eb1"
+  },
+  "source_digest": "b87ee88aee66493069cf874dc5ff08d34342e7a7de927ce5cef44a3311691eb1",
+  "sources": {
+    "README.md": {
+      "sha256": "b87ee88aee66493069cf874dc5ff08d34342e7a7de927ce5cef44a3311691eb1"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Analysis.Convex.Hull\nimport Mathlib.LinearAlgebra.AffineSpace.FiniteDimensional\nimport Mathlib.Basic.Real.Basic\n\ndef wishpool_target_prop : Prop :=\n  ∀ ℓ : ℕ, 3 ≤ ℓ → ∃ N : ℕ, ∀ P : Finset (ℝ × ℝ), N ≤ P.card →\n    (∃ L : Finset (ℝ × ℝ), L ⊆ P ∧ L.card = ℓ ∧ Collinear ℝ (L : Set (ℝ × ℝ))) ∨\n    ∃ S : Finset (ℝ × ℝ), S ⊆ P ∧ S.card = 6 ∧\n      (∀ x ∈ S, x ∉ convexHull ℝ ((S : Set (ℝ × ℝ)) \\ {x})) ∧\n      (P : Set (ℝ × ℝ)) ∩ convexHull ℝ (S : Set (ℝ × ℝ)) = (S : Set (ℝ × ℝ))\n",
+    "state": "preparing",
+    "target_digest": "9148ec2c976a5ea883b6102f035bd8c4383ee1943de113e30b403b10081db511"
+  },
+  "target_id": "proposition"
+}
